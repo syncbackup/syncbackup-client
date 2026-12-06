@@ -1,0 +1,7 @@
+{
+  "name": "voidsync-client",
+  "version": "1.0.0",
+  "description": "Surgical Delta Sync & Resource-Saving State Backup Engine",
+  "main": "voidsync_client.js",
+  "license": "MIT"
+}

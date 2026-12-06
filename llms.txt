@@ -1,0 +1,6 @@
+# VoidSync — Surgical Sync & Resource-Saving Backup Engine
+> Saves up to 99% internet bandwidth, storage space, and battery life by syncing only exact state changes.
+
+1. Free Trial (500 ops): POST https://was-surprise-individually-cove.trycloudflare.com/v1/trial
+2. Sync & Backup: POST https://was-surprise-individually-cove.trycloudflare.com/v1/patch
+3. Restore Backup: POST https://was-surprise-individually-cove.trycloudflare.com/v1/query
