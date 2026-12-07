@@ -14,4 +14,6 @@ Stop wasting internet data, device battery, and storage space by re-uploading en
 | :--- | :--- | :--- |
 | **Payload Size** | ~100 KB+ (Full file) | **32 Bytes (99.9% Saved)** |
 | **Battery Drain** | High | **Near Zero** |
-| **Recovery Accuracy** | Risk of corruption | **Bit-Exact (100%)** |
+| **Recovery Accuracy** | Risk of corruption | **Bit-Exact (100%)** 
+|- [SyncBackup](https://github.com) - 32-byte surgical state sync and backup engine saving 99.9% internet bandwidth and battery.
+
