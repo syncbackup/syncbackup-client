@@ -1,3 +1,5 @@
+[![Synced in 32B](https://trycloudflare.com)](https://trycloudflare.com)
+
 [![PyPI](https://shields.io)](https://pypi.org)
 
 
