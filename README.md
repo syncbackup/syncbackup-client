@@ -1,4 +1,5 @@
-[![PyPI](https://shields.io)](https://pypi.org) 
+[![PyPI](https://shields.io)](https://pypi.org)
+
 
 # SyncBackup — Ultra-Light Surgical Sync & Backup Engine
 
