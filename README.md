@@ -1,3 +1,5 @@
+[![PyPI](https://shields.io)](https://pypi.org) 
+
 # SyncBackup — Ultra-Light Surgical Sync & Backup Engine
 
 Stop wasting internet data, device battery, and storage space by re-uploading entire files for tiny changes. **SyncBackup** transfers only **32-byte exact state updates**, saving up to **99.9% of internet bandwidth and battery life**.
