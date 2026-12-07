@@ -1,0 +1,14 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SyncBackup 32-Byte Sync & Backup API",
+    "version": "1.0.0",
+    "description": "Surgical 32-byte real-time state sync and instant persistent backup."
+  },
+  "servers": [{"url": "https://trycloudflare.com"}],
+  "paths": {
+    "/v1/state/{index}": {
+      "get": {"summary": "Read 32-byte synced & backed-up state", "parameters": [{"name": "index", "in": "path", "required": true, "schema": {"type": "integer"}}]}
+    }
+  }
+}
